@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+*.egg-info/
+
+# training artifacts: large, reproducible, not meant for version control —
+# see the README "Results" section for how they're surfaced instead
+models/**/*.zip
+videos/*.mp4
+runs/
+wandb/

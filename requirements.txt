@@ -1,0 +1,7 @@
+gymnasium[mujoco]>=1.0
+stable-baselines3[extra]>=2.3
+wandb>=0.17
+imageio>=2.34
+imageio-ffmpeg>=0.5
+moviepy>=1.0
+pytest>=7.4
